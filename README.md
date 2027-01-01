@@ -2,6 +2,10 @@
 
 A local BetterDiscord plugin that opens a separate, styled desktop window for microphone and call status. The installable file is **`dist\DiscordVoiceWidget.plugin.js`**. You do not need Node.js or a build step to install that file.
 
+![Demo voice widget showing call participants, voice status, and volume controls](assets/screenshot.png)
+
+*Demo rendered with fictional users and call data.*
+
 The window integration follows the approach demonstrated by [MiniChat v0.8.9](https://github.com/Snusene/BetterDiscordPlugins/blob/481cb38f510b39a768d78ec1c43bcfdda258735b/MiniChat/MiniChat.plugin.js): Discord's popout actions, popout wrapper, and window store, discovered through `BdApi.Webpack`. No chat patches, raw Electron window construction, or external server are used.
 
 ## Install locally on Windows
